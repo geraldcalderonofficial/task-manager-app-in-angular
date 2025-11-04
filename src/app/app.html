@@ -1,0 +1,12 @@
+<div class="max-w-7xl mx-auto">
+  <h1 class="text-3xl font-bold text-center p-4">Task Manager</h1>
+</div>
+
+<div class="grid grid-cols-4 gap-4 px-4">
+  <!-- Task Form -->
+  <app-task-form></app-task-form>
+
+  <app-task-list [heading]="'Todo'"></app-task-list>
+  <app-task-list [heading]="'In Progress'"></app-task-list>
+  <app-task-list [heading]="'Completed'"></app-task-list>
+</div>
